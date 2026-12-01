@@ -2,7 +2,7 @@
 """Writes the one-line programmer horoscope to /output/entry.txt."""
 import os
 
-ENTRY = "Capricorn: This week you will bravely deploy on Friday and spend the weekend learning what rollback really means."
+ENTRY = "Scorpio: Venus enters your standup; you will say almost done with such confidence the ticket starts believing you."
 
 
 def main() -> None:
